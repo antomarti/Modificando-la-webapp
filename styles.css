@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: sans-serif;
+    background: #0c151d;
+    color: white;
+  
+    /* 🔥 CENTRADO REAL */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* 🔥 HEADER + PRODUCTS + FOOTER COMO CARDS */
+  .header,
+  .footer,
+  .products {
+    width: 100%;
+    max-width: 500px;
+  
+    margin: 20px 0;
+    padding: 16px;
+  
+    text-align: center;
+  
+    border-radius: 16px;
+    background: #1b2633;
+  
+    /* borde visible como antes */
+    border: 2px solid #2c3b4d;
+  
+    /* sombra para efecto tarjeta */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  }
+  
+  /* TITULO PRODUCTS */
+  .products h2 {
+    margin-bottom: 16px;
+  }
+  
+  /* LISTA */
+  ul {
+    list-style: none;
+  }
+  
+  /* ITEMS */
+  li {
+    padding: 10px;
+    margin-bottom: 8px;
+  
+    border-radius: 10px;
+    background: #243447;
+  
+    border-bottom: none;
+  }
+  
+  /* FOOTER un poco más suave */
+  .footer {
+    opacity: 0.9;
+  }
